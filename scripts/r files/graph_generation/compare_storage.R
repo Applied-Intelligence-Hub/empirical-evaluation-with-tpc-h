@@ -2,6 +2,7 @@ library(dplyr)
 library(tidyr)
 library(ggplot2)
 #Comparison between Norm and Denorm Storage Components (at SF10)
+## load dataSize data set
 dataSize$Type <- factor(
   c("Table Size", "Primary Key Index", "Query Index", "Index Total Size", "Total Data"),
   levels = c("Table Size", "Primary Key Index", "Query Index", "Index Total Size", "Total Data")
